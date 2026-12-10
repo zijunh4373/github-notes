@@ -7,4 +7,4 @@
 # Repo:
 * Add files that are repositories which basically are your projects.
 # Commit: 
-* Make changes to said files that allows you to view the history/version of the files that would have a unique identifierSS for them.
+* Make changes to said files that allows you to view the history/version of the files that would have a unique identifier for them.
